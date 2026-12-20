@@ -3,13 +3,13 @@ pipleline {
   agent any 
 
   stages {
-    stage('compile') {
+    stage('Compile') {    
       steps {
         echo 'Compiling...'
         sh 'javac HelloWorld.java'
       }
     }
-    stages('Run') {
+    stage('Run') {
       steps {
         echo 'Running...'
         sh 'java HelloWorld'
