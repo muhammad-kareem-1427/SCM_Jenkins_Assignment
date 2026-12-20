@@ -1,5 +1,6 @@
+groovy
 pipleline {
-  agentany 
+  agent any 
 
   stages {
     stage('compile') {
